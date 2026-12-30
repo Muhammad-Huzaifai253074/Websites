@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>My Daily Tasks</h1>
+        <p>Organize your day and stay productive!</p>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Add Task Section -->
+        <section>
+            <h2>Add a New Task</h2>
+
+            <form>
+                <label for="task-title">Task Title:</label>
+                <input
+                    type="text"
+                    id="task-title"
+                    name="task-title"
+                    placeholder="Enter your task"
+                >
+
+                <label for="due-date">Due Date:</label>
+                <input
+                    type="date"
+                    id="due-date"
+                    name="due-date"
+                >
+
+                <label for="priority">Priority:</label>
+                <select id="priority" name="priority">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+
+                <button type="button">Add Task</button>
+            </form>
+        </section>
+
+        <!-- Task List Section -->
+        <section>
+            <h2>My Tasks</h2>
+
+            <!-- Task Filters -->
+            <nav aria-label="Task filters">
+                <button type="button">All</button>
+                <button type="button">Active</button>
+                <button type="button">Completed</button>
+            </nav>
+
+            <!-- Tasks -->
+            <ul>
+
+                <li>
+                    <input type="checkbox" id="task1" checked>
+                    <label for="task1">Complete HTML Assignment and University Project</label>
+                    <span>Medium Priority</span>
+                    <span>Due: 30 December 2026</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="task2">
+                    <label for="task2">Learn CSS Fundamentals and JavaScript lectures completion</label>
+                    <span>High Priority</span>
+                    <span>Due: 31 December 2026</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="task3">
+                    <label for="task3">Practice JavaScript and complete one basic project of Javascript</label>
+                    <span>Medium Priority</span>
+                    <span>Due: 01 January 2027</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="task4" checked>
+                    <label for="task4">Organize Study Notes and prepare a document for final exams</label>
+                    <span>Low Priority</span>
+                    <span>Due: 30 December 2026</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="task5">
+                    <label for="task5">Prepare Weekly Schedule and final exams schedule</label>
+                    <span>Low Priority</span>
+                    <span>Due: 02 January 2027</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Daily Tasks. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
