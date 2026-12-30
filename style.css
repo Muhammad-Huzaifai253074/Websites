@@ -1,0 +1,252 @@
+
+/* =========================
+   BLACK & YELLOW THEME
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111111;
+    color: #f5f5f5;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background-color: #080808;
+    color: #ffcc00;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 2px solid #ffcc00;
+}
+
+header h1 {
+    font-size: 34px;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #aaaaaa;
+    font-size: 15px;
+}
+
+/* Main Content */
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Sections */
+
+section {
+    background-color: #1c1c1c;
+    padding: 28px;
+    margin-bottom: 28px;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+section h2 {
+    color: #ffcc00;
+    font-size: 22px;
+    margin-bottom: 22px;
+}
+
+/* Form */
+
+form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+form label {
+    color: #dddddd;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+form input,
+form select {
+    padding: 12px;
+    background-color: #292929;
+    color: white;
+    border: 1px solid #444444;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #ffcc00;
+}
+
+/* Buttons */
+
+button {
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+/* Add Task Button */
+
+form button {
+    background-color: #ffcc00;
+    color: #111111;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+form button:hover {
+    background-color: #e6b800;
+}
+
+/* Task Filters */
+
+nav {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+nav button {
+    background-color: #292929;
+    color: #cccccc;
+    border: 1px solid #444444;
+    padding: 9px 20px;
+    border-radius: 7px;
+}
+
+nav button:first-child {
+    background-color: #ffcc00;
+    color: #111111;
+    border-color: #ffcc00;
+    font-weight: bold;
+}
+
+/* Task List */
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 17px 10px;
+    border-bottom: 1px solid #333333;
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+li input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #ffcc00;
+}
+
+/* Completed Tasks */
+
+li input[type="checkbox"]:checked + label {
+    text-decoration: line-through;
+    color: #777777;
+}
+
+/* Task Titles */
+
+li label {
+    color: #eeeeee;
+}
+
+/* Priority Labels */
+
+li span:nth-of-type(1) {
+    font-size: 11px;
+    font-weight: bold;
+    padding: 5px 11px;
+    border-radius: 20px;
+}
+
+/* Medium Priority */
+
+li:nth-child(1) span:nth-of-type(1),
+li:nth-child(3) span:nth-of-type(1) {
+    background-color: #4a3b0b;
+    color: #ffcc00;
+}
+
+/* High Priority */
+
+li:nth-child(2) span:nth-of-type(1) {
+    background-color: #4a2020;
+    color: #ff7777;
+}
+
+/* Low Priority */
+
+li:nth-child(4) span:nth-of-type(1),
+li:nth-child(5) span:nth-of-type(1) {
+    background-color: #173c2b;
+    color: #65d99a;
+}
+
+/* Due Date */
+
+li span:nth-of-type(2) {
+    font-size: 12px;
+    color: #999999;
+}
+
+/* Edit & Delete Buttons */
+
+li button {
+    padding: 7px 12px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+li button:first-of-type {
+    background-color: #ffcc00;
+    color: #111111;
+}
+
+li button:last-of-type {
+    background-color: #3b2020;
+    color: #ff7777;
+}
+
+/* Footer */
+
+footer {
+    background-color: #080808;
+    border-top: 1px solid #333333;
+    text-align: center;
+    padding: 22px;
+    color: #999999;
+    font-size: 13px;
+    margin-top: 30px;
+}
