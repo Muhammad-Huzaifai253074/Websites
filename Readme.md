@@ -1,0 +1,1 @@
+A simple file for how to run the todo applicaton the technologies used 
